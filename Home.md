@@ -7,7 +7,7 @@
 * [[Home画面]]
 * [[Profile画面]]
 * [[BlogView画面]]
-* [[WriteView画面]]
+* [[WriteBlog画面]]
 
 ## チーム内での決め事
 
