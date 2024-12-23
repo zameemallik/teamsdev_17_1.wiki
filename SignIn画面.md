@@ -15,10 +15,10 @@
 ## アクション一覧
 ID | トリガー | イベント
 -- | -- | --
-A-01 | C-02入力時 | onChange
-A-02 | C-03入力時 | onChange
-A-03 | C-04押下時 | onSubmit
-A-04 | C-05押下時 | Link
+A-01 | C-01入力時 | onChange
+A-02 | C-02入力時 | onChange
+A-03 | C-03押下時 | onSubmit
+A-04 | C-04押下時 | Link
 
 ### A-01
 1.メールアドレスの形になっているかをチェックする
