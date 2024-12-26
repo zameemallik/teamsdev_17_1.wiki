@@ -24,13 +24,13 @@
 #A-01
 下記取得条件に沿ってpostsテーブルから、現在ログインしているユーザーのidとpostsテーブルのuser_idと一致するレコードを取得し,postsのデータを各コンポーネントに渡して表示する。
 
-C-01: posts.image_path
-C-02: posts.title
-C-03: posts.category_id
-C-04: posts.user_id
-C-05: posts.created_at（投稿したとき)
-      posts.updated_at（更新したとき）
-C-06: posts.content
+C-01: posts.image_path  
+C-02: posts.title  
+C-03: posts.category_id  
+C-04: posts.user_id  
+C-05: posts.created_at（投稿したとき)  
+      posts.updated_at（更新したとき)  
+C-06: posts.content  
 
 #A-02
 posts.idに紐づいたBlogView画面へ遷移する
