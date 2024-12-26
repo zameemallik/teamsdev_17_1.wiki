@@ -29,7 +29,7 @@ C-02: posts.title
 C-03: posts.category_id  
 C-04: posts.user_id  
 C-05: posts.created_at（投稿したとき)  
-\&emsp; posts.updated_at（更新したとき)  
+　　　posts.updated_at（更新したとき)  
 C-06: posts.content  
 
 #A-02
